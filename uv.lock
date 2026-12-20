@@ -624,7 +624,7 @@ name = "exceptiongroup"
 version = "1.3.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
+    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/85/ac/f882fe3234606340c8729372da0fb98c634b97a560c9d375d9afea21496b/exceptiongroup-1.3.2.tar.gz", hash = "sha256:ca82e69f0cb535fbde934885744b67669a3efddd50fe7bc00d3398839fcaddec", size = 34687, upload-time = "2026-11-19T22:10:16.815Z" }
 wheels = [
@@ -1160,7 +1160,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "livekit-agents", specifier = "~=1.9" },
-    { name = "livekit-plugins-limops", specifier = ">=0.1.0" },
+    { name = "livekit-plugins-limops", specifier = ">=0.1.1" },
     { name = "python-dotenv" },
 ]
 
@@ -1342,14 +1342,14 @@ wheels = [
 
 [[package]]
 name = "livekit-plugins-limops"
-version = "0.1.0"
+version = "0.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livekit-agents", extra = ["openai"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1a/8f/1c450b52732049ea29e9d5e94922092c0a0b620f0b98561d28aa0723c4ab/livekit_plugins_limops-0.1.0.tar.gz", hash = "sha256:fc2800fdf3d6c5f5bca0e3c3342ee3906ce2985ae58c148fd66acc5fd64a6f38", size = 15836, upload-time = "2026-12-20T14:55:16.039Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/7c/fc879708a3a18f5a148560e440906e5a1f644146ed489aa36116fc835a92/livekit_plugins_limops-0.1.1.tar.gz", hash = "sha256:b1f287a8d513168de5b1dc24f845d57a170cb0ef0670f5f74299828ca91e3515", size = 17337, upload-time = "2026-12-20T19:29:04.446Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/25/68/b609938cd707914d8bdab0b872a160e372c1a9d1a39aeb8299cd7e30e239/livekit_plugins_limops-0.1.0-py3-none-any.whl", hash = "sha256:d82995350184782d11f2d477241769ed1470aed0b24c88f23b38d843966d3576", size = 13256, upload-time = "2026-12-20T14:55:15.001Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/c2/72cb7c3118bc093430b23377f00deb74f3853b6e9993ffb3fd5941284553/livekit_plugins_limops-0.1.1-py3-none-any.whl", hash = "sha256:d390cdb570cd153a937ef56aac768e3ffddbc743b4a8d35d266b7479e27daed8", size = 14096, upload-time = "2026-12-20T19:29:03.367Z" },
 ]
 
 [[package]]
