@@ -75,7 +75,7 @@ async def receptionist(ctx: JobContext) -> None:
     # LimOps detects turns, transcribes the caller, runs the model and speaks, so the
     # session needs no STT, TTS or turn detector. It reads LIMOPS_API_KEY.
     session = AgentSession(
-        llm=limops.realtime.RealtimeModel(voice="marin", language=LANGUAGE),
+        llm=limops.realtime.RealtimeModel(voice="limops", language=LANGUAGE),
     )
     await session.start(agent=Receptionist(), room=ctx.room)
     await ctx.connect()
