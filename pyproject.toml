@@ -5,7 +5,7 @@ description = "A voice agent built with LiveKit Agents and the LimOps Realtime A
 requires-python = ">=3.10, <3.15"
 dependencies = [
     "livekit-agents~=1.9",
-    "livekit-plugins-limops>=0.1.1",
+    "livekit-plugins-limops>=0.2.0",
     "python-dotenv",
 ]
 
